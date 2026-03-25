@@ -1,0 +1,79 @@
+[
+    {
+        "state": "NCT of Delhi",
+        "district": "Delhi",
+        "market": "Azadpur",
+        "commodity": "Tomato",
+        "variety": "Hybrid",
+        "arrival_date": "12/02/2026",
+        "min_price": "2500",
+        "max_price": "4500",
+        "modal_price": "3500"
+    },
+    {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "market": "Lasalgaon",
+        "commodity": "Onion",
+        "variety": "Red",
+        "arrival_date": "12/02/2026",
+        "min_price": "1200",
+        "max_price": "2400",
+        "modal_price": "1800"
+    },
+    {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "market": "Kolar",
+        "commodity": "Tomato",
+        "variety": "Local",
+        "arrival_date": "12/02/2026",
+        "min_price": "1500",
+        "max_price": "3200",
+        "modal_price": "2400"
+    },
+    {
+        "state": "Punjab",
+        "district": "Ludhiana",
+        "market": "Ludhiana",
+        "commodity": "Wheat",
+        "variety": "PDW 291",
+        "arrival_date": "12/02/2026",
+        "min_price": "2200",
+        "max_price": "2350",
+        "modal_price": "2275"
+    },
+    {
+        "state": "Uttar Pradesh",
+        "district": "Agra",
+        "market": "Agra",
+        "commodity": "Potato",
+        "variety": "Desi",
+        "arrival_date": "12/02/2026",
+        "min_price": "800",
+        "max_price": "1100",
+        "modal_price": "950"
+    },
+    {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "market": "Bowenpally",
+        "commodity": "Rice",
+        "variety": "Sona Masuri",
+        "arrival_date": "12/02/2026",
+        "min_price": "4200",
+        "max_price": "5500",
+        "modal_price": "4800"
+    },
+    {
+        "state": "Madhya Pradesh",
+        "district": "Indore",
+        "market": "Indore",
+        "commodity": "Soybean",
+        "variety": "Yellow",
+        "arrival_date": "12/02/2026",
+        "min_price": "3800",
+        "max_price": "4400",
+        "modal_price": "4100"
+    }
+]
